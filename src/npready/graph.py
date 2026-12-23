@@ -70,7 +70,7 @@ def _parse_endpoint(val: str):
     'https://platform.example' -> ('platform.example', 443)   # scheme supplies the port
 
     An explicit ``:port`` always wins; the scheme is only consulted when the value
-    carries none. Without this an endpoint like ``ANKRA_URL=https://host`` yields a
+    carries none. Without this an endpoint like ``PLATFORM_URL=https://host`` yields a
     portless edge, which cannot be expressed as a NetworkPolicy rule.
     """
     raw = val.strip().lower()
