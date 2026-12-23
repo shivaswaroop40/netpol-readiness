@@ -161,7 +161,7 @@ def test_pod_qualified_headless_host_resolves_in_cluster():
 
 
 def test_scheme_supplies_port_when_value_has_none():
-    """`ANKRA_URL=https://host` is a real egress dependency on :443. Without the
+    """`PLATFORM_URL=https://host` is a real egress dependency on :443. Without the
     scheme default it derived a portless edge, which cannot be written as a
     NetworkPolicy rule. Found on a live cluster; an explicit port still wins."""
     assert _parse_endpoint("https://platform.thesis.example") == ("platform.thesis.example", 443)
